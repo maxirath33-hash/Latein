@@ -1,0 +1,27 @@
+LATEIN-KARTEIKARTEN – ANDROID INSTALLATION
+
+Diese Version ist eine installierbare Web-App (PWA), keine APK-Datei. Sie kann auf Android wie eine App mit eigenem Icon und Vollbild gestartet werden.
+
+WICHTIG: Chrome kann eine PWA nur von einer sicheren HTTPS-Adresse installieren (oder lokalhost). Das ZIP allein lässt sich daher nicht direkt als APK installieren.
+
+INSTALLATION:
+1. Lade den ZIP-Inhalt auf einen HTTPS-Webhost hoch (z. B. GitHub Pages oder einen eigenen Webserver). Alle Dateien müssen im selben Ordner liegen.
+2. Öffne die HTTPS-Adresse in Google Chrome auf Android.
+3. Menü ⋮ > „App installieren“ oder „Zum Startbildschirm hinzufügen“.
+4. Danach erscheint „Latein“ mit eigenem Icon am Startbildschirm.
+
+MEMORY-MODUS:
+- Schalter „Memory-Modus“ aktivieren, damit geschaffte und noch zu übende Karten lokal im Browser gespeichert bleiben.
+- „Geschaffte zurücksetzen“ löscht nur den Status „geschafft“.
+- „Alles zurücksetzen“ löscht den gesamten Lernstand.
+- Die Daten bleiben auf diesem Gerät und in diesem Browser; sie werden nicht synchronisiert.
+
+Die App kann nach dem ersten Laden auch offline verwendet werden.
+
+
+VERBFORMEN:
+- Auf jeder Karte gibt es den Button „Verbformen“.
+- Er zeigt die sechs Personen im Präsens (ich, du, er/sie/es, wir, ihr, sie).
+- Die Konjugation wird aus dem erkannten Infinitiv abgeleitet; esse und posse sind separat hinterlegt.
+- Weitere Stammformen werden nur aus dem jeweiligen Vokabeleintrag übernommen. Nicht vorhandene oder unsichere Formen werden nicht geraten.
+- Da die Excel-Vorlage teils OCR-Fehler enthält, bitte die Formen bei Bedarf mit dem Schulbuch abgleichen.
